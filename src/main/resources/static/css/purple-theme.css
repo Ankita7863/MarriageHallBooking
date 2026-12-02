@@ -1,0 +1,449 @@
+
+/* =====================================================
+   MARRIAGE HALL BOOKING MANAGEMENT SYSTEM
+   COMPLETE PURPLE THEME
+   ===================================================== */
+
+/* 1. PURPLE COLOR VARIABLES */
+
+:root {
+    --purple: #6D28D9;
+    --purple-dark: #4C1D95;
+    --purple-light: #8B5CF6;
+    --purple-soft: #EDE9FE;
+    --purple-pale: #F5F3FF;
+
+    --paper: #F7F5FC;
+    --white: #FFFFFF;
+    --ink: #292044;
+    --muted: #766D89;
+    --line: #DDD6FE;
+}
+
+
+/* 2. GENERAL PAGE STYLE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--paper) !important;
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--purple-dark);
+}
+
+h1, h2, .stat-num {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* 3. WEBSITE HEADER */
+
+.site-header {
+    background: linear-gradient(
+        120deg,
+        var(--purple-dark),
+        var(--purple)
+    ) !important;
+
+    color: var(--white) !important;
+    border-bottom: 4px solid #C4B5FD;
+}
+
+.site-header h1 {
+    color: var(--white) !important;
+}
+
+.site-header .header-sub {
+    color: #E9D5FF !important;
+    font-size: 0.95rem;
+}
+
+
+/* 4. NAVIGATION BAR */
+
+.navbar-custom {
+    background: #3B176F !important;
+}
+
+.navbar-custom .nav-link {
+    color: #E9D5FF !important;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    background: var(--purple-light) !important;
+    color: var(--white) !important;
+}
+
+.navbar-custom .navbar-toggler {
+    border: 1px solid #C4B5FD;
+    color: white;
+}
+
+.navbar-custom .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+/* 5. PAGE HEADINGS */
+
+.section-title {
+    color: var(--purple-dark) !important;
+    font-weight: 700;
+}
+
+
+/* 6. COMMON PANELS */
+
+.panel {
+    background: var(--white) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: 12px !important;
+    padding: 1.25rem;
+
+    box-shadow: 0 4px 14px
+        rgba(76, 29, 149, 0.08);
+}
+
+.panel h3 {
+    color: var(--purple-dark);
+    font-weight: 700;
+}
+
+.form-panel {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+
+/* 7. REPORT SEARCH SECTIONS */
+
+.panel.mb-4 {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #F3EDFF
+    ) !important;
+
+    border: 1px solid #D8C5FF !important;
+    border-left: 5px solid var(--purple) !important;
+    border-radius: 12px !important;
+
+    padding: 1.4rem !important;
+
+    box-shadow: 0 4px 12px
+        rgba(76, 29, 149, 0.09);
+}
+
+.panel.mb-4 h3 {
+    color: var(--purple-dark) !important;
+}
+
+
+/* 8. DASHBOARD STATISTIC CARDS */
+
+.stat {
+    background: var(--white) !important;
+    border: 1px solid var(--line) !important;
+    border-left: 5px solid var(--purple-light) !important;
+    border-radius: 10px !important;
+
+    padding: 1rem;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 3px 10px
+        rgba(76, 29, 149, 0.07);
+}
+
+.stat-num {
+    font-size: 1.7rem;
+    line-height: 1.2;
+    color: var(--purple) !important;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--muted) !important;
+}
+
+
+/* 9. OTHER DASHBOARD CARDS */
+
+.card {
+    background: var(--white) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 12px
+        rgba(76, 29, 149, 0.07);
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-title {
+    color: var(--purple-dark);
+}
+
+
+/* 10. MAIN PURPLE BUTTONS */
+
+.btn-maroon,
+.btn-gold,
+.btn-primary,
+.btn-success {
+    background: var(--purple) !important;
+    border: 1px solid var(--purple) !important;
+    color: var(--white) !important;
+
+    border-radius: 8px !important;
+    font-weight: 600;
+    padding: 9px 18px;
+
+    transition: 0.2s ease;
+}
+
+.btn-maroon:hover,
+.btn-gold:hover,
+.btn-primary:hover,
+.btn-success:hover {
+    background: var(--purple-dark) !important;
+    border-color: var(--purple-dark) !important;
+    color: var(--white) !important;
+}
+
+
+/* 11. SAVE BOOKING BUTTON */
+
+#btnSave {
+    background: var(--purple) !important;
+    border: 1px solid var(--purple) !important;
+    color: white !important;
+
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-weight: 700;
+}
+
+#btnSave:hover {
+    background: var(--purple-dark) !important;
+    border-color: var(--purple-dark) !important;
+}
+
+
+/* 12. REPORT SEARCH BUTTONS */
+
+#formDates button,
+#formCapacity button,
+#formStatus button {
+    background: var(--purple) !important;
+    border: 1px solid var(--purple) !important;
+    color: white !important;
+
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-weight: 600;
+}
+
+#formDates button:hover,
+#formCapacity button:hover,
+#formStatus button:hover {
+    background: var(--purple-dark) !important;
+}
+
+
+/* 13. OUTLINE BUTTONS */
+
+.btn-outline-secondary,
+.btn-outline-primary {
+    color: var(--purple) !important;
+    border-color: var(--purple) !important;
+    border-radius: 7px;
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-primary:hover {
+    background: var(--purple) !important;
+    border-color: var(--purple) !important;
+    color: white !important;
+}
+
+
+/* 14. FORM LABELS */
+
+.form-label {
+    color: var(--purple-dark) !important;
+    font-weight: 600;
+}
+
+
+/* 15. INPUT FIELDS */
+
+.form-control,
+.form-select {
+    background: var(--white) !important;
+    color: var(--ink) !important;
+
+    border: 1px solid var(--line) !important;
+    border-radius: 7px !important;
+
+    padding: 10px 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--purple-light) !important;
+
+    box-shadow: 0 0 0 3px
+        rgba(139, 92, 246, 0.18) !important;
+}
+
+
+/* 16. TABLES */
+
+.table {
+    background: var(--white);
+    color: var(--ink);
+}
+
+.table thead th {
+    background: var(--purple-soft) !important;
+    color: var(--purple-dark) !important;
+
+    border-bottom: 2px solid var(--purple-light) !important;
+
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.table tbody tr:hover {
+    background: var(--purple-pale) !important;
+}
+
+.table td,
+.table th {
+    border-color: #E9DDFC;
+    vertical-align: middle;
+}
+
+
+/* 17. BOOKING STATUS */
+
+.badge-status {
+    display: inline-block;
+    font-weight: 600;
+    padding: 0.4em 0.7em;
+    border-radius: 5px;
+}
+
+.badge-confirmed {
+    background: #DCFCE7 !important;
+    color: #166534 !important;
+}
+
+.badge-pending {
+    background: #FEF3C7 !important;
+    color: #92400E !important;
+}
+
+.badge-cancelled {
+    background: #FEE2E2 !important;
+    color: #991B1B !important;
+}
+
+
+/* 18. LINKS */
+
+a {
+    color: var(--purple);
+}
+
+a:hover {
+    color: var(--purple-dark);
+}
+
+
+/* 19. EMPTY MESSAGES */
+
+.empty-note {
+    color: var(--muted);
+    margin: 1rem 0 0;
+}
+
+
+/* 20. ALERTS */
+
+.alert {
+    border-radius: 8px;
+}
+
+
+/* 21. BUTTON AND INPUT FOCUS */
+
+.btn:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #C4B5FD;
+    outline-offset: 2px;
+}
+
+
+/* 22. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .panel {
+        padding: 1rem;
+    }
+
+    .panel.mb-4 {
+        padding: 1rem !important;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .form-panel {
+        max-width: 100%;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    .site-header .btn {
+        width: 100%;
+    }
+
+    #btnSave {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+
+/* 23. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}
